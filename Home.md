@@ -1,6 +1,6 @@
-Welcome to the Spoon-Knife wiki!
+###Welcome to the Spoon-Knife wiki!
 
-### Well hello there!
+Well hello there!
 
 This repository is meant to provide an example for *forking* a repository on GitHub.
 
